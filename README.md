@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>IT enthusiast · University of Moratuwa undergraduate</strong><br>
-  Interested in web and mobile application development
+  Interested in Software Application  Development
 </p>
 
 <p align="center">
